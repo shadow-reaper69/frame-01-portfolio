@@ -1,0 +1,40 @@
+:root {
+  /* Core Brand Colours */
+  --bg-deep: #101114;
+  --bg-slate: #252A34;
+  --bg-elevated: #17191E;
+  --accent-yellow: #F9ED69;
+  --text-primary: #F4F3EE;
+  --text-muted: #92969D;
+  --border-divider: #3C414B;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing Scale (8px base) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-24: 6rem;    /* 96px */
+  --space-32: 8rem;    /* 128px */
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter-x: clamp(1.25rem, 4vw, 3.5rem);
+
+  /* Motion Durations & Easings */
+  --dur-micro: 180ms;
+  --dur-hover: 260ms;
+  --dur-reveal: 650ms;
+  --dur-major: 900ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
